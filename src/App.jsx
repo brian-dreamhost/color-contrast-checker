@@ -163,7 +163,7 @@ export default function App() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
 
           {/* Left Column: Color Inputs */}
-          <div className="space-y-6">
+          <div className="space-y-6 min-w-0">
             {/* Color Input Cards */}
             <div className="card-gradient border border-metal/20 rounded-2xl p-5 sm:p-6 space-y-6">
               <ColorInput
@@ -236,7 +236,7 @@ export default function App() {
           </div>
 
           {/* Right Column: Results */}
-          <div className="space-y-6" aria-live="polite" role="region" aria-label="Contrast check results">
+          <div className="space-y-6 min-w-0" aria-live="polite" role="region" aria-label="Contrast check results">
             {/* Contrast Results */}
             <div className="card-gradient border border-metal/20 rounded-2xl p-5 sm:p-6">
               <ContrastResults ratio={ratio} />
